@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="100%" height="100%" fill="#fff7fb"/>
+  <g transform="translate(600,360)">
+    <ellipse rx="220" ry="160" fill="#ffdfe6" stroke="#ff9fb1" stroke-width="6"/>
+    <g transform="translate(-80,-60)">
+      <rect x="-240" y="-160" width="480" height="320" rx="20" fill="#fff" stroke="#ffd1e0" stroke-width="4"/>
+      <circle cx="0" cy="0" r="36" fill="#ff4a17"/>
+      <text x="0" y="6" font-family="Poppins, sans-serif" font-size="18" fill="#fff" text-anchor="middle">AI</text>
+    </g>
+  </g>
+  <text x="50" y="760" font-family="Poppins, sans-serif" font-size="34" fill="#333">Goiter Analysis Model</text>
+</svg>

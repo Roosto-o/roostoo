@@ -1,0 +1,25 @@
+Praveen Kumar K
+
+Email: sit23cs050@sairamtap.edu.in
+Mobile: +91 9025770472
+
+Education:
+Sri Sai Ram Institute Of Technology, B.E Computer Science and Engineering (GPA: 7.51)
+
+Experience:
+- Edunet Foundation, Project Intern (Jun 2024 - Jul 2024)
+- The ProEducator, Graphic Designing Intern (Jul 2025 - Aug 2025)
+- Google Gemini, Student Ambassador (Sep 2025 - Dec 2025)
+- Airports Authority Of India, Project Intern (Dec 2025 - Jan 2026)
+
+Volunteering Experience:
+- IEEE Computer Society SSIT, Design Head (Nov 2024 - Present)
+- Sairam Technoculture, Mastermind (Nov 2025 - Present)
+
+Projects:
+1. Smart Management With IOT (SMIT)
+2. R.A.I.C.E Management
+3. LexiSense
+4. Medical diagnosis using AI
+
+Technical Skills: Python, C, UI/UX, Drone Technology, Website Management, Google Cloud, Android Studio
